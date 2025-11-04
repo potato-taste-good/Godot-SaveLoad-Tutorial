@@ -1,0 +1,44 @@
+[gd_resource type="Theme" load_steps=8 format=3 uid="uid://tekjuftain5n"]
+
+[ext_resource type="FontFile" uid="uid://dnjni27u8phnb" path="res://assets/PixelNewspaperIII.ttf" id="1_7j863"]
+[ext_resource type="Texture2D" uid="uid://fyfqbagyvuir" path="res://assets/panel-border-000.png" id="2_50bnw"]
+[ext_resource type="Texture2D" uid="uid://ccheqlvgrkj5o" path="res://assets/divider-fade-002.png" id="3_50bnw"]
+[ext_resource type="Texture2D" uid="uid://8vr0s3wbwrms" path="res://assets/panel-000.png" id="3_cefca"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ed8xq"]
+content_margin_left = 16.0
+content_margin_top = 24.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+texture = ExtResource("2_50bnw")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cefca"]
+texture = ExtResource("3_50bnw")
+texture_margin_left = 48.0
+texture_margin_top = 6.0
+texture_margin_right = 2.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 96, 10)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u7cj8"]
+texture = ExtResource("3_cefca")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+modulate_color = Color(0.047058824, 0.07450981, 0.09019608, 1)
+
+[resource]
+Button/font_sizes/font_size = 24
+Button/fonts/font = ExtResource("1_7j863")
+Button/styles/focus = SubResource("StyleBoxTexture_ed8xq")
+Button/styles/hover = SubResource("StyleBoxTexture_ed8xq")
+Button/styles/normal = SubResource("StyleBoxTexture_ed8xq")
+Button/styles/pressed = SubResource("StyleBoxTexture_ed8xq")
+HSeparator/constants/separation = 64
+HSeparator/styles/separator = SubResource("StyleBoxTexture_cefca")
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_u7cj8")

@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://dg37jnwnxc6t8"]
+
+[ext_resource type="Texture2D" uid="uid://dmd2utp7437nv" path="res://assets/rogues.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://lminidt2yn70" path="res://scripts/player.gd" id="2_onrkg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
+atlas = ExtResource("1_4flbx")
+region = Rect2(64, 32, 32, 32)
+
+[node name="Player" type="Sprite2D" groups=["savable"]]
+texture = SubResource("AtlasTexture_onrkg")
+script = ExtResource("2_onrkg")
